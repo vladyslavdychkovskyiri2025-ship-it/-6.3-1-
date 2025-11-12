@@ -1,0 +1,7 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+C:\Users\Vlad\source\repos\лаба 6.3 рек\UnitTest1\UnitTest1.cpp(30,60): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library C:\Users\Vlad\source\repos\лаба 6.3 рек\x64\Debug\UnitTest1.lib and object C:\Users\Vlad\source\repos\лаба 6.3 рек\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> C:\Users\Vlad\source\repos\лаба 6.3 рек\x64\Debug\UnitTest1.dll
